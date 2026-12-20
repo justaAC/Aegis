@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Aegis Vault</string>
+    <string name="title_activity_main">Aegis Vault</string>
+    <string name="package_name">app.aegisvault.offline</string>
+    <string name="custom_url_scheme">aegisvault</string>
+
+    <string name="shortcut_new_login_short">New Login</string>
+    <string name="shortcut_new_login_long">Create Encrypted Login</string>
+    <string name="shortcut_generator_short">Generator</string>
+    <string name="shortcut_generator_long">Offline Password Generator</string>
+    <string name="shortcut_audit_short">Audit</string>
+    <string name="shortcut_audit_long">Offline Security Audit</string>
+</resources>

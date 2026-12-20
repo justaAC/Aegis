@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_login"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_new_login_short"
+        android:shortcutLongLabel="@string/shortcut_new_login_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.aegisvault.offline"
+            android:targetClass="app.aegisvault.offline.MainActivity">
+            <extra android:name="aegis_shortcut" android:value="new-login" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="password_generator"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_generator_short"
+        android:shortcutLongLabel="@string/shortcut_generator_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.aegisvault.offline"
+            android:targetClass="app.aegisvault.offline.MainActivity">
+            <extra android:name="aegis_shortcut" android:value="generator" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="security_audit"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_audit_short"
+        android:shortcutLongLabel="@string/shortcut_audit_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.aegisvault.offline"
+            android:targetClass="app.aegisvault.offline.MainActivity">
+            <extra android:name="aegis_shortcut" android:value="audit" />
+        </intent>
+    </shortcut>
+</shortcuts>

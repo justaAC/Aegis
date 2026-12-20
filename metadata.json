@@ -1,0 +1,8 @@
+{
+  "name": "Android SecureVault Offline Password Keeper",
+  "description": "An offline, zero-knowledge password manager utilizing AES-256 encryption, biometric authentication, and no network access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
